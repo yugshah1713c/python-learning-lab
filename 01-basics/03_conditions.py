@@ -1,7 +1,7 @@
-#### Diffrence between is and == ####
+#### Difference between is and == ####
 
-# is :: this operator refers to the memory refrence comparision
-# == :: this operator refers to the value comparision 
+# is :: this operator refers to the memory reference comparision
+# == :: this operator refers to the value comparison 
 
 a = [1,2,3]
 b = a
@@ -9,7 +9,7 @@ b = a
 print(a is b)
 print(a == b)
 
-# Note :: if two variable are true for is then they will be always true for ==
+# Note :: if two variables are true for is then they will be always true for ==
 
 #### Short-circuit ordering ####
 
