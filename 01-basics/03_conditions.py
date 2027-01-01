@@ -1,6 +1,6 @@
 #### Difference between is and == ####
 
-# is :: this operator refers to the memory reference comparision
+# is :: this operator refers to the memory reference comparison
 # == :: this operator refers to the value comparison 
 
 a = [1,2,3]
